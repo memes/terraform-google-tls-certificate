@@ -395,19 +395,19 @@ wheels = [
 
 [[package]]
 name = "google-cloud-dns"
-version = "0.37.1"
+version = "0.37.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "google-cloud-core" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/48/bd/60329f83b220a46bd5673b1cf9334689a7a2f3897bf8505ba3ae3e74f301/google_cloud_dns-0.37.1.tar.gz", hash = "sha256:84e87e6bbe11845e3576484f55be5aa44abcbd2e677cd57d3f841e77ab927702", size = 23294, upload-time = "2026-08-25T19:18:46.597Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/1d/76/48aeb9b6c0cdbc8edbd1dea58aae87f1b5ab36a43ce3a9469e9725492bf1/google_cloud_dns-0.37.2.tar.gz", hash = "sha256:295629de0ee9f5569ea321df17a0986f44d9675f736d65493a078121cdbe321a", size = 23269, upload-time = "2026-09-29T19:26:00.464Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/6a/32/e321d28b98bcb4412a85af15c3cc3efca0f361eddfc68ee400a0de2acf30/google_cloud_dns-0.37.1-py3-none-any.whl", hash = "sha256:ac6f6f7f0f55c2aa1a45639a738d2486782267f85c6bb5a356377d84f26700e7", size = 18664, upload-time = "2026-08-24T21:55:32.854Z" },
+    { url = "https://files.pythonhosted.org/packages/37/10/4688f2433b55eeda35e2bda41aeed302e4d70994a8cf32144270c8765255/google_cloud_dns-0.37.2-py3-none-any.whl", hash = "sha256:92e898b1343c53608a696c5b164a01a2c46d19c75d485501b3af5ec693871f99", size = 18664, upload-time = "2026-09-29T19:25:36.695Z" },
 ]
 
 [[package]]
 name = "google-cloud-iam"
-version = "2.25.0"
+version = "2.26.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "google-api-core", extra = ["grpc"] },
@@ -417,14 +417,14 @@ dependencies = [
     { name = "proto-plus" },
     { name = "protobuf" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b1/41/41bc40a72a095feb7b21483b68c40e336314bc4a4d8067442c64fcbdb78f/google_cloud_iam-2.25.0.tar.gz", hash = "sha256:af311f839cb7791e582093940ec114323fc6a92110e9807844026eb09704c479", size = 621407, upload-time = "2026-08-25T19:18:53.051Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/42/08/4f88586e9e1cc65754200fc60adf25c2ca7b7da0407a6dcf13362e69e63a/google_cloud_iam-2.26.0.tar.gz", hash = "sha256:d44a86e5cb0bbc904c459b1367bd0124eef802fe0af72ac378f87f7f8e5b2d42", size = 613465, upload-time = "2026-10-01T18:16:49.524Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/50/df/c6a837dc04bd1ce95f20a41c6a9470fda78f83074704ddc00ec8a7409f0f/google_cloud_iam-2.25.0-py3-none-any.whl", hash = "sha256:adaa7e9a44d48f521e5be7bce7d52f74f9f097885f641865d50caaacc79abf86", size = 567102, upload-time = "2026-08-24T21:55:38.53Z" },
+    { url = "https://files.pythonhosted.org/packages/e8/62/bee32ed798f52c1188c57c5ef9ec584db3829ee02b8a3b2469c6d0dcf314/google_cloud_iam-2.26.0-py3-none-any.whl", hash = "sha256:77bb8d9d8a9c94b1632196fd4d88c52c0f2ceb35075514eb91af25ed6857b300", size = 564869, upload-time = "2026-10-01T18:10:35.8Z" },
 ]
 
 [[package]]
 name = "google-cloud-resource-manager"
-version = "1.18.0"
+version = "1.19.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "google-api-core", extra = ["grpc"] },
@@ -434,9 +434,9 @@ dependencies = [
     { name = "proto-plus" },
     { name = "protobuf" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/12/70/d467d93528905700826d26a48ad16ac39d4b36dd6efb5a86fb338efa81aa/google_cloud_resource_manager-1.18.0.tar.gz", hash = "sha256:db689f800a14c66d041196a7fbb8bb8aae8dc87f28c2929e101a5ec766b15512", size = 463674, upload-time = "2026-06-22T23:22:27.09Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f4/1f/a2f23d2c2c0a34dab2e689d11ac4f20d77ac51c4832953beece2bc39e48a/google_cloud_resource_manager-1.19.0.tar.gz", hash = "sha256:68e5d28ed9091ab1adf04a77876b09d553e97a440fba78163f6ce2b5fe5f2558", size = 446420, upload-time = "2026-10-01T18:17:54.309Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/3f/62/2dbecda08a32aa9d4e6909eba3e31731c2d4452687bb6364a8d7950aed74/google_cloud_resource_manager-1.18.0-py3-none-any.whl", hash = "sha256:69bab144acd75878ebe44b720903dc3d140cb7d3be3261eaa8bc81e48afaff33", size = 404211, upload-time = "2026-06-22T23:20:25.88Z" },
+    { url = "https://files.pythonhosted.org/packages/53/47/0bf39ed47f5012f85bf75673e13e0ee29ad39e72e8f55796c42880b9dfe9/google_cloud_resource_manager-1.19.0-py3-none-any.whl", hash = "sha256:74f94950288ff3d04082b4bd514af0632c74b507601e68d0399f35ae2cc8cc2e", size = 395250, upload-time = "2026-10-01T18:12:00.104Z" },
 ]
 
 [[package]]
