@@ -350,7 +350,7 @@ wheels = [
 
 [[package]]
 name = "google-cloud-certificate-manager"
-version = "1.14.0"
+version = "1.16.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "google-api-core", extra = ["grpc"] },
@@ -359,9 +359,9 @@ dependencies = [
     { name = "proto-plus" },
     { name = "protobuf" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/53/d3/e9fffaf0da38fab19fa067cdb4d992221a0cb40670df6ce308bfeb2374e9/google_cloud_certificate_manager-1.14.0.tar.gz", hash = "sha256:67b6b004b3001d3947879d15b643b17671e4bd799386d0b761ca3e5f680ad1e1", size = 144142, upload-time = "2026-06-03T15:13:08.401Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/7d/a6/8355dc4075b9a76740e4ca491cdf34d420870f1c88ee3d3bfc718277de41/google_cloud_certificate_manager-1.16.0.tar.gz", hash = "sha256:dcca27f4e84522723090325f1e6c57e1912f7787e172730d2804745caad74d8f", size = 149020, upload-time = "2026-10-22T23:43:20.628Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/24/df/c301bc8ad3706960cfd214ce9f3a820e9821d2a1e8d3d1c0133d0b974493/google_cloud_certificate_manager-1.14.0-py3-none-any.whl", hash = "sha256:64741d30be799ae559c61c3d4fdbd03d93626a947f7f14c1912ab57d96610463", size = 103928, upload-time = "2026-06-03T15:12:25.184Z" },
+    { url = "https://files.pythonhosted.org/packages/8f/0d/c6d1da831c3ee375f981fb57f142347babff531469f002c84424167dfbb0/google_cloud_certificate_manager-1.16.0-py3-none-any.whl", hash = "sha256:d50e9fa0d54275a2d6637997cc94e2089b8af940952fafd0ff20ae10d0b9f527", size = 106647, upload-time = "2026-10-22T23:42:52.171Z" },
 ]
 
 [[package]]
